@@ -40,3 +40,9 @@ want to get solid on. I expect it to take the whole year.
 - Course Log: the course, why I picked it, and my progress.
 - Evidence: assignment results and lectures completed.
 - Learner Bio: a short intro for younger students starting VLD.
+
+## Acknowledgements
+
+- Course: *Data Structures* (数据结构) by Prof. Deng Junhui, Tsinghua University, hosted on [XuetangX](https://www.xuetangx.com/course/THU08091000384). Programming assignments graded by [Tsinghua OJ](https://dsa.cs.tsinghua.edu.cn/oj/).
+- Quote on the Learner Bio page: Edsger Dijkstra, [EWD 1036](https://www.cs.utexas.edu/~EWD/transcriptions/EWD10xx/EWD1036.html) (1988).
+- This site uses [Hexo](https://hexo.io/) with the [Fluid](https://github.com/fluid-dev/hexo-theme-fluid) theme.

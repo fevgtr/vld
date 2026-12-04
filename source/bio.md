@@ -17,8 +17,20 @@ I finished AP Computer Science A and have some USACO experience, so I'm comforta
 
 <blockquote style="text-align: center; border-left: none; font-style: italic; padding: 1em 2em;">
 "It is time to unmask the computing community as a Secret Society for the Creation and Preservation of Artificial Complexity."<br>
-— Edsger Dijkstra
+— Edsger Dijkstra, EWD 1036 (1988)
 </blockquote>
+
+## Is this course for you?
+
+You need working C++ before you start: classes, templates, and pointers. The course assumes you can read and write C++ code and jumps straight into algorithm analysis. If you've only done Python or Java, the syntax will get in the way.
+
+The lectures are in Mandarin Chinese. There are no subtitles. If you can't follow a university lecture in Chinese, this isn't the right course.
+
+Math-wise, you should know logarithms and basic summation notation. The course teaches the rest (series formulas, growth rates, loop invariants), but it moves fast. I had AP Calculus before starting, which helped with the proofs in section D.
+
+This is harder than AP Computer Science A. AP CS A stops at arrays and basic recursion. This course starts where AP CS A ends, and the assignments are graded by Tsinghua's OJ, which is strict about time limits.
+
+Expect about 2 hours a week: one period of class time plus some work outside class for assignments and review.
 
 ## Advice for a G10 student starting VLD
 
