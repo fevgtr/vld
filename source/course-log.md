@@ -1,6 +1,6 @@
 ---
 title: Course Log
-date: 2026-11-27
+date: 2026-12-04
 ---
 
 ## Course
@@ -26,7 +26,7 @@ Chapter 1 (绪论):
 | A | What computation is | Done |
 | B | Computation models (Turing machine, RAM), 01B assignment | Done |
 | C | Asymptotic complexity, 01C assignment (full marks) | Done |
-| D | Algorithm analysis (series, loops, bubble sort) | In progress |
+| D | Algorithm analysis (series, loops, bubble sort, estimation), 01D assignment | Done |
 
 ## Sessions
 
@@ -41,5 +41,6 @@ Chapter 1 (绪论):
 | 10 | 6 Nov | [Big-O and efficiency](/vld/journal/2026/11/06/week-10/) |
 | 11 | 13 Nov | [Hard problems and growth rates](/vld/journal/2026/11/13/week-11/) |
 | 13 | 27 Nov | [Algorithm analysis and bubble sort](/vld/journal/2026/11/27/week-13/) |
+| 14 | 4 Dec | [Finishing Chapter 1](/vld/journal/2026/12/04/week-14/) |
 
 Weeks 4, 6, 8, and 12 had no VLD session.
