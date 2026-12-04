@@ -13,7 +13,7 @@ Summation formulas, and why bubble sort is O(n²).
 
 ## 1. What I worked on
 
-Continued section D on algorithm analysis. D1-2 级数 covers the summation formulas that keep showing up in complexity proofs. D2-1 循环 is about analyzing loops by counting iterations. D2-2 非极端元素+起泡排序 introduces bubble sort as a first concrete sorting algorithm.
+Last week's plan was D1-2 on summation formulas and D2 on loop analysis. Covered all three this session. D1-2 级数 covers the summation formulas that keep showing up in complexity proofs. D2-1 循环 is about analyzing loops by counting iterations. D2-2 非极端元素+起泡排序 introduces bubble sort as a first concrete sorting algorithm.
 
 ## 2. What was challenging, and how I handled it
 
@@ -29,7 +29,7 @@ I watched D1-2 before D2-1 so the summation formulas were fresh when the loop an
 
 ## 4. What I'll do differently next session
 
-Move further into section D and try to analyze a loop or algorithm on my own before the lecture gives the answer.
+Finish the remaining parts of section D. For each new algorithm, I'll write my own complexity estimate before the lecture shows the answer, since doing that with the loop counting in D2 is what made the summation formulas click.
 
 ## Evidence
 

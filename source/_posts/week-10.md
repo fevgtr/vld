@@ -13,7 +13,7 @@ From counting operations to classifying how fast they grow.
 
 ## 1. What I worked on
 
-渐进复杂度 (asymptotic complexity): C1-1 主流长远 on why only the dominant term matters as input grows, C1-2 大O记号 on the formal definition of Big-O notation, C2-1 高效解 on what counts as an efficient algorithm, and C2-2 有效解 on identifying polynomial complexity by dropping lower-order terms and focusing on the highest-degree term.
+I've been counting RAM operations as planned last session, and it helped: the Big-O definitions made more sense because I already had concrete costs to abstract over. This week: 渐进复杂度 (asymptotic complexity): C1-1 主流长远 on why only the dominant term matters as input grows, C1-2 大O记号 on the formal definition of Big-O notation, C2-1 高效解 on what counts as an efficient algorithm, and C2-2 有效解 on identifying polynomial complexity by dropping lower-order terms and focusing on the highest-degree term.
 
 ## 2. What was challenging, and how I handled it
 
@@ -29,7 +29,7 @@ I watched C1-1 first so the motivation was clear before the formalism in C1-2, a
 
 ## 4. What I'll do differently next session
 
-Start applying Big-O to code I write, so estimating complexity becomes automatic.
+Finish the rest of section C (C3 on hard problems, C4 on growth rates) and attempt the 01C assignment. Getting the full picture of complexity classes before the assignment should help.
 
 ## Evidence
 

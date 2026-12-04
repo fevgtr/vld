@@ -13,7 +13,7 @@ All theory this week. Measuring algorithms without running them.
 
 ## 1. What I worked on
 
-绪论 B1: performance measurement, problem size, worst-case analysis, and the idealised computation model.
+I did the setup outside class this time, as planned, so the whole period went to content. Covered 绪论 B1: performance measurement, problem size, worst-case analysis, and the idealised computation model.
 
 ## 2. What was challenging, and how I handled it
 
@@ -27,7 +27,7 @@ I kept connecting the theory to stuff I already knew from competitive programmin
 
 ## 4. What I'll do differently next session
 
-After each video, close the tab and restate the main idea in one sentence before moving on.
+After each video, close the tab and restate the main idea in one sentence before moving on. Next up is B2 on the Turing machine, which is more abstract than B1, so this summarizing habit should help.
 
 ## Evidence
 

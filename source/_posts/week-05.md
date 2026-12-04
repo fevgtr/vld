@@ -13,7 +13,7 @@ Back after a two-week gap. Mid-Autumn Festival meant no class on the 25th.
 
 ## 1. What I worked on
 
-绪论 B2: the Turing machine model and a worked example. Two videos, then I traced the example on paper myself.
+I kept using the one-sentence summary technique from Week 3 while reviewing my notes during the break. This week: 绪论 B2: the Turing machine model and a worked example. Two videos, then I traced the example on paper myself.
 
 ## 2. What was challenging, and how I handled it
 
@@ -29,7 +29,7 @@ I traced the example on paper, caught my own mistake with the transition table, 
 
 ## 4. What I'll do differently next session
 
-Keep reviewing previous notes before each session, since it helped me get back in after the break.
+Keep reviewing previous notes before each session, since it helped me get back in after the break. Next is B3 on the RAM model, which builds on the Turing machine, so having B2 fresh will matter.
 
 ## Evidence
 

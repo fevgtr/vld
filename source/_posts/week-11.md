@@ -13,7 +13,7 @@ What separates problems you can solve fast from problems nobody knows how to.
 
 ## 1. What I worked on
 
-Finished the rest of 渐进复杂度: C3-1 难解 on intractable problems, C3-2 2-Subset on a classic hard problem, C4 增长速度 on comparing how different functions grow, and the 01C 渐进复杂度 assignment (full marks). Also started the next section with D1-1 算法分析.
+Last week's plan was to finish section C and attempt 01C. Both done, full marks on the assignment. Finished the rest of 渐进复杂度: C3-1 难解 on intractable problems, C3-2 2-Subset on a classic hard problem, C4 增长速度 on comparing how different functions grow, and the 01C 渐进复杂度 assignment. Also started the next section with D1-1 算法分析.
 
 ## 2. What was challenging, and how I handled it
 
@@ -29,7 +29,7 @@ I finished all the remaining videos, scored full marks on the 01C assignment, an
 
 ## 4. What I'll do differently next session
 
-Continue section D on algorithm analysis and keep applying Big-O when estimating costs.
+Move to D1-2 on summation formulas and then D2 on loop analysis. The series in D1-2 keep showing up in complexity proofs, so learning the closed forms first should make the loop analysis easier to follow.
 
 ## Evidence
 

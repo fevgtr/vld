@@ -13,7 +13,7 @@ Checkpoint session. Built this website and reviewed my progress so far.
 
 ## 1. What I worked on
 
-Set up this site (Hexo + Fluid theme on GitHub Pages) and mapped out what I've covered across five sessions.
+I've been reviewing notes before each session since Week 5, and that habit made it easier to map everything out for this checkpoint. Set up this site (Hexo + Fluid theme on GitHub Pages) and mapped out what I've covered across five sessions.
 
 ## 2. What was challenging, and how I handled it
 
@@ -27,7 +27,7 @@ Nobody asked me to build this site or do a checkpoint review. I wanted to see wh
 
 ## 4. What I'll do differently next session
 
-Start submitting to the online judge. The next topics (RAM model, big-O) should have code exercises. Also keep up the routine of reviewing notes before each Friday.
+Start submitting to the online judge. The 01B assignment on computation models is next, and I want to attempt it before watching the explanation video. Also keep reviewing notes before each session.
 
 ## Evidence
 

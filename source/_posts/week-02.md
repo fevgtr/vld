@@ -13,7 +13,7 @@ Got everything set up and started the first real lectures.
 
 ## 1. What I worked on
 
-Enrolled on XuetangX, registered on the Tsinghua OJ, set up g++ locally. Then watched 绪论 A on what "computation" means: rope computers, straightedge constructions, the four properties of an algorithm.
+Last week's plan was to enrol and register on the OJ in one go. Done: enrolled on XuetangX, registered on the Tsinghua OJ with the same email, and set up g++ locally. Then watched 绪论 A on what "computation" means: rope computers, straightedge constructions, the four properties of an algorithm.
 
 ## 2. What was challenging, and how I handled it
 
@@ -27,7 +27,7 @@ I stayed with the parts that seemed pointless, and the rope and straightedge exa
 
 ## 4. What I'll do differently next session
 
-Do all setup outside of class so the full period goes to content.
+Do all setup outside of class so the full period goes to content. Next I want to cover 绪论 B1 on performance measurement, since I know what a basic operation is now, and B1 is about counting them to measure how fast an algorithm runs.
 
 ## Evidence
 

@@ -13,7 +13,7 @@ Moving past Turing machines to a computation model closer to real hardware.
 
 ## 1. What I worked on
 
-绪论 B3: the RAM (Random Access Machine) model and worked examples. B3-1 covered the model itself, B3-2 applied it to concrete problems. Also finished the 01B 计算模型 assignment and watched the video explanation for it.
+Following the checkpoint plan, I submitted the 01B assignment and completed it before watching the explanation. Also covered 绪论 B3: the RAM (Random Access Machine) model and worked examples. B3-1 covered the model itself, B3-2 applied it to concrete problems.
 
 ## 2. What was challenging, and how I handled it
 
@@ -29,7 +29,7 @@ I reviewed my B2 notes before starting so the comparison made sense, and I finis
 
 ## 4. What I'll do differently next session
 
-Start using the RAM model to estimate costs of simple code I write, so the counting becomes automatic.
+Start using the RAM model to count operations in code I write, so it becomes automatic before section C introduces Big-O. Next I want to cover C1 and C2.
 
 ## Evidence
 
