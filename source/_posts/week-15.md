@@ -13,7 +13,7 @@ Writing the same algorithm as a loop and as a recursive call, and measuring both
 
 ## 1. What I worked on
 
-Last week's plan was to start section E on iteration and recursion. Covered all of E1: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). Started E2-1 分而治之 (divide and conquer).
+Last week's plan was to start section E on iteration and recursion. I'd already watched all of E1 outside class: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). So this session I moved on to E2-1 分而治之 (divide and conquer).
 
 ## 2. What was challenging, and how I handled it
 
