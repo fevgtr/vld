@@ -28,7 +28,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://fevgtr.github.io/vld/vld/images/ch1-progress-2.png">
 <meta property="article:published_time" content="2026-12-11T02:30:00.000Z">
-<meta property="article:modified_time" content="2026-12-11T02:56:31.402Z">
+<meta property="article:modified_time" content="2026-12-11T03:01:22.906Z">
 <meta property="article:author" content="103PA">
 <meta property="article:tag" content="ch1">
 <meta name="twitter:card" content="summary_large_image">
@@ -380,7 +380,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          2k words
+          2.1k words
         
       </span>
     
@@ -391,7 +391,7 @@
         
         
         
-          17 mins
+          18 mins
         
       </span>
     
@@ -439,7 +439,7 @@
 <p>Splitting a problem in half, and working out what that costs.</p>
 <span id="more"></span>
 
-<h2 id="1-What-I-worked-on"><a href="#1-What-I-worked-on" class="headerlink" title="1. What I worked on"></a>1. What I worked on</h2><p>Last week’s plan was to start section E on iteration and recursion. I’d already watched all of E1 outside class: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). This session I watched E2-1 分而治之 (divide and conquer) and E2-2 二分递归 (binary recursion for summing an array).</p>
+<h2 id="1-What-I-worked-on"><a href="#1-What-I-worked-on" class="headerlink" title="1. What I worked on"></a>1. What I worked on</h2><p>Last week’s plan was to start section E on iteration and recursion. I’d already watched all of E1 outside class: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). This session I watched E2-1 分而治之 (divide and conquer) and E2-2 二分递归 (binary recursion for summing an array). I also worked on this website: added screenshots of my XuetangX progress and assignment results to the Evidence page, and updated the Course Log to show sections E and F.</p>
 <h2 id="2-What-was-challenging-and-how-I-handled-it"><a href="#2-What-was-challenging-and-how-I-handled-it" class="headerlink" title="2. What was challenging, and how I handled it"></a>2. What was challenging, and how I handled it</h2><p>The lectures give two ways to find the running time of a recursive function. A recursion trace draws every call and adds up the work in each one. A recurrence equation writes the cost in terms of itself, like T(n) &#x3D; T(n-1) + O(1) for summing an array one element at a time, and then solves it. The trace was easier to picture, but it gets messy once a function calls itself more than once. The recurrence is cleaner, so I solved the array sum one by unrolling it by hand until I saw it came out to O(n), matching what the trace gave.</p>
 <p>E1-5 was the side-by-side comparison I wanted from last week. The lecture writes reverse() recursively (swap the two ends, then reverse the middle), then turns it into a loop. Since the recursive call is the last thing the function does, it converts straight into a while loop with the same O(n) cost and no extra stack space.</p>
 <p>E2-2 sums an array a different way: split it in half, sum each half recursively, and add the two results. That gives T(n) &#x3D; 2T(n&#x2F;2) + O(1). Unrolling it the way I did in E1 didn’t work as easily, so I went back to drawing the recursion tree, messy or not: 1 call at the top, then 2, then 4, down to n calls at the bottom. That’s about 2n calls in total, so it’s still O(n), the same as the one-element-at-a-time version.</p>
