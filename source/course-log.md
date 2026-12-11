@@ -44,6 +44,6 @@ Chapter 1 (绪论):
 | 11 | 13 Nov | [Hard problems and growth rates](/vld/journal/2026/11/13/week-11/) |
 | 13 | 27 Nov | [Algorithm analysis and bubble sort](/vld/journal/2026/11/27/week-13/) |
 | 14 | 4 Dec | [Correctness proofs and estimation](/vld/journal/2026/12/04/week-14/) |
-| 15 | 11 Dec | [Iteration and recursion](/vld/journal/2026/12/11/week-15/) |
+| 15 | 11 Dec | [Divide and conquer](/vld/journal/2026/12/11/week-15/) |
 
 Weeks 4, 6, 8, and 12 had no VLD session.

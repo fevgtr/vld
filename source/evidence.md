@@ -20,9 +20,11 @@ date: 2026-12-11
 - 绪论 B1 to B3: performance measurement, Turing machine, RAM model
 - 绪论 C1 to C4: Big-O, efficient vs. intractable problems, growth rates
 - 绪论 D1-1, D1-2, D2-1, D2-2, D2-2-1, D3-1, D3-2: algorithm analysis, series, loops, bubble sort, correctness proofs, estimation
-- 绪论 E1-1 to E1-5: iteration vs. recursion, decrease and conquer, recursion traces, recurrence equations, array reversal
+- 绪论 E1-1 to E1-5, E2-1, E2-2: iteration vs. recursion, decrease and conquer, recursion traces, recurrence equations, array reversal, divide and conquer, binary recursion
 
-![XuetangX Chapter 1 progress page, sections A to E](/vld/images/ch1-progress.png)
+![XuetangX Chapter 1 progress page, sections A to D](/vld/images/ch1-progress.png)
+
+![XuetangX Chapter 1 progress page, sections D and E](/vld/images/ch1-progress-2.png)
 
 ## This website
 
