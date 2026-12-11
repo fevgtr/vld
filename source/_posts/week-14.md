@@ -1,5 +1,5 @@
 ---
-title: "Week 14: Finishing Chapter 1"
+title: "Week 14: Correctness proofs and estimation"
 date: 2026-12-04 10:30
 tags: [ch1]
 categories: [journal]
@@ -7,13 +7,13 @@ categories: [journal]
 
 **Week 14 · 4 December 2026**
 
-Correctness proofs, estimation, and the last assignment of Chapter 1.
+Correctness proofs, estimation, and the 01D assignment.
 
 <!-- more -->
 
 ## 1. What I worked on
 
-Last week's plan was to finish the remaining parts of section D and write my own complexity estimates before the lecture showed the answer. Covered D2-2-1 正确性的证明 on proving bubble sort is correct, D3-1 and D3-2 封底估算 on back-of-envelope estimation, and completed the 01D 复杂度分析 assignment. That finishes Chapter 1 (绪论).
+Last week's plan was to finish the remaining parts of section D and write my own complexity estimates before the lecture showed the answer. Covered D2-2-1 正确性的证明 on proving bubble sort is correct, D3-1 and D3-2 封底估算 on back-of-envelope estimation, and completed the 01D 复杂度分析 assignment. That finishes section D.
 
 ## 2. What was challenging, and how I handled it
 
@@ -25,11 +25,11 @@ Back-of-envelope estimation in D3 was about getting rough answers fast: is this 
 
 **Self-score: 100**
 
-I wrote my own complexity estimates for the D3 examples before the lecture revealed them, which is what I planned last session. Finished every section of Chapter 1 and all three assignments (01B, 01C, 01D).
+I wrote my own complexity estimates for the D3 examples before the lecture revealed them, which is what I planned last session. Section D is done, and so are all three assignments so far (01B, 01C, 01D).
 
 ## 4. What I'll do differently next session
 
-Start Chapter 2 on iteration and recursion. The first few sections cover how to convert between iterative and recursive implementations, which connects back to the loop analysis from D2. I want to cover the opening lectures and try writing both versions of the same algorithm side by side.
+Start section E on iteration and recursion, the next part of Chapter 1. The first few lectures cover how to convert between iterative and recursive implementations, which connects back to the loop analysis from D2. I want to cover the opening lectures and try writing both versions of the same algorithm side by side.
 
 ## Evidence
 
