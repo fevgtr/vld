@@ -13,7 +13,7 @@ Splitting a problem in half, and working out what that costs.
 
 ## 1. What I worked on
 
-Last week's plan was to start section E on iteration and recursion. I'd already watched all of E1 outside class: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). This session I watched E2-1 分而治之 (divide and conquer) and E2-2 二分递归 (binary recursion for summing an array).
+Last week's plan was to start section E on iteration and recursion. I'd already watched all of E1 outside class: E1-1 迭代与递归, E1-2 减而治之 (decrease and conquer), E1-3 递归跟踪 (recursion trace), E1-4 递推方程 (recurrence equations), and E1-5 数组倒置 (reversing an array). This session I watched E2-1 分而治之 (divide and conquer) and E2-2 二分递归 (binary recursion for summing an array). I also worked on this website: added screenshots of my XuetangX progress and assignment results to the Evidence page, and updated the Course Log to show sections E and F.
 
 ## 2. What was challenging, and how I handled it
 
