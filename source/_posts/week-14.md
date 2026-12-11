@@ -35,4 +35,4 @@ Start section E on iteration and recursion, the next part of Chapter 1. The firs
 
 XuetangX watch history for D2-2-1 正确性的证明, D3-1 封底估算, and D3-2 封底估算. 01D 复杂度分析 assignment completed.
 
-![XuetangX progress showing completed D2-2-1, D3-1, and 01D assignment](/vld/images/week14-progress.png)
+![XuetangX progress showing completed D2-2-1, D3-1, and 01D assignment](/images/week14-progress.png)

@@ -37,4 +37,4 @@ Next is E2-3 on the Master Theorem. Drawing the recursion tree worked for E2-2, 
 
 XuetangX progress showing E1-1 to E1-5, E2-1, and E2-2 at 100%.
 
-![XuetangX Chapter 1 progress: sections D and E](/vld/images/ch1-progress-2.png)
+![XuetangX Chapter 1 progress: sections D and E](/images/ch1-progress-2.png)
