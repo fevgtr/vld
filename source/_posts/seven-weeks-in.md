@@ -13,7 +13,7 @@ Checkpoint session. Built this website and reviewed my progress so far.
 
 ## 1. What I worked on
 
-I've been reviewing notes before each session since Week 5, and that habit made it easier to map everything out for this checkpoint. Set up this site (Hexo + Fluid theme on GitHub Pages) and mapped out what I've covered across five sessions.
+I've been reviewing notes before each session since Week 5, and that habit made it easier to map everything out for this checkpoint. Set up this site (Hexo + Fluid theme on GitHub Pages) and went back over what I've covered across five sessions.
 
 ## 2. What was challenging, and how I handled it
 
@@ -23,11 +23,11 @@ It's easy to keep watching the next video, so I used this session to review what
 
 **Self-score: 100**
 
-Nobody asked me to build this site or do a checkpoint review. I wanted to see where I was before the semester went further.
+I wanted to see where I actually was before the semester went further, so I went through all five sessions before building anything.
 
 ## 4. What I'll do differently next session
 
-Start submitting to the online judge. The 01B assignment on computation models is next, and I want to attempt it before watching the explanation video. Also keep reviewing notes before each session.
+The 01B assignment on computation models is next, and I want to attempt it before watching the explanation video. Also keep reviewing notes before each session.
 
 ## Evidence
 
@@ -39,4 +39,4 @@ Start submitting to the online judge. The 01B assignment on computation models i
 | 2 Oct | 5 | 绪论 B2: Turing machines |
 | 16 Oct | 7 | This checkpoint |
 
-Through most of Chapter 1 (绪论). Still ahead: RAM model, big-O notation, iteration and recursion.
+Still ahead in Chapter 1 (绪论): the RAM model, big-O notation, algorithm analysis, iteration and recursion, and dynamic programming.

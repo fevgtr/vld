@@ -3,6 +3,8 @@ title: Evidence
 date: 2026-12-11
 ---
 
+<div class="markdown-body">
+
 ## Assignments
 
 | Assignment | Result |
@@ -29,3 +31,5 @@ date: 2026-12-11
 ## This website
 
 Built in Week 7 with Hexo and the Fluid theme, hosted on GitHub Pages.
+
+</div>
