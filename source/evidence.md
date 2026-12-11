@@ -7,9 +7,12 @@ date: 2026-12-11
 
 | Assignment | Result |
 |---|---|
+| 01A 计算 (computation) | Completed |
 | 01B 计算模型 (computation models) | Completed |
 | 01C 渐进复杂度 (asymptotic complexity) | Full marks |
 | 01D 复杂度分析 (algorithm analysis) | Completed |
+
+![XuetangX assignment page for Chapter 1: 01A to 01D all submitted](/vld/images/assignments.png)
 
 ## Lectures completed
 
