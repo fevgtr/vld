@@ -24,9 +24,10 @@ date: 2026-12-11
 - 绪论 D1-1, D1-2, D2-1, D2-2, D2-2-1, D3-1, D3-2: algorithm analysis, series, loops, bubble sort, correctness proofs, estimation
 - 绪论 E1-1 to E1-5, E2-1, E2-2: iteration vs. recursion, decrease and conquer, recursion traces, recurrence equations, array reversal, divide and conquer, binary recursion
 
-![XuetangX Chapter 1 progress page, sections A to D](/images/ch1-progress.png)
-
-![XuetangX Chapter 1 progress page, sections D and E](/images/ch1-progress-2.png)
+<div class="img-row">
+<img src="/vld/images/ch1-progress.png" alt="XuetangX Chapter 1 progress page, sections A to D">
+<img src="/vld/images/ch1-progress-2.png" alt="XuetangX Chapter 1 progress page, sections D and E">
+</div>
 
 ## This website
 

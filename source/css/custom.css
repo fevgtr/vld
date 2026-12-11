@@ -5,3 +5,12 @@
   max-width: 100%;
   cursor: zoom-in;
 }
+
+.img-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 1rem 0;
+}
